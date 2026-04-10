@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "RagFlow.Net.VectorStores.InMemory/0.1.0": {
+        "dependencies": {
+          "RagFlow.Net.Core": "0.1.0"
+        },
+        "runtime": {
+          "RagFlow.Net.VectorStores.InMemory.dll": {}
+        }
+      },
+      "RagFlow.Net.Core/0.1.0": {
+        "runtime": {
+          "RagFlow.Net.Core.dll": {
+            "assemblyVersion": "0.1.0.0",
+            "fileVersion": "0.1.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RagFlow.Net.VectorStores.InMemory/0.1.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RagFlow.Net.Core/0.1.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

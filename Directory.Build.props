@@ -1,0 +1,22 @@
+<Project>
+  <PropertyGroup>
+    <Authors>RagFlow Contributors</Authors>
+    <Company>RagFlow</Company>
+    <Product>RagFlow.Net</Product>
+    <Description>Modular, provider-agnostic RAG framework for .NET.</Description>
+    <PackageProjectUrl>https://github.com/your-org/ragflow-net</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/your-org/ragflow-net</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>rag;ai;llm;embeddings;retrieval;vector-db</PackageTags>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <Deterministic>true</Deterministic>
+    <ContinuousIntegrationBuild>false</ContinuousIntegrationBuild>
+    <Version>0.1.0</Version>
+    <NoWarn>$(NoWarn);1591</NoWarn>
+  </PropertyGroup>
+</Project>

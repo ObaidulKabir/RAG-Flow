@@ -1,0 +1,217 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.2": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net6.0/_._": {}
+        }
+      },
+      "RagFlow.Net.Core/0.1.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/RagFlow.Net.Core.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/RagFlow.Net.Core.dll": {}
+        }
+      },
+      "RagFlow.Net.Extensions/0.1.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2",
+          "RagFlow.Net.Core": "0.1.0"
+        },
+        "compile": {
+          "bin/placeholder/RagFlow.Net.Extensions.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/RagFlow.Net.Extensions.dll": {}
+        }
+      },
+      "RagFlow.Net.Providers.OpenAI/0.1.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "RagFlow.Net.Core": "0.1.0"
+        },
+        "compile": {
+          "bin/placeholder/RagFlow.Net.Providers.OpenAI.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/RagFlow.Net.Providers.OpenAI.dll": {}
+        }
+      },
+      "RagFlow.Net.VectorStores.InMemory/0.1.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "RagFlow.Net.Core": "0.1.0"
+        },
+        "compile": {
+          "bin/placeholder/RagFlow.Net.VectorStores.InMemory.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/RagFlow.Net.VectorStores.InMemory.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.2": {
+      "sha512": "3iE7UF7MQkCv1cxzCahz+Y/guQbTqieyxyaWKhrRO91itI9cOKO76OHeQDahqG4MmW5umr3CcCvGmK92lWNlbg==",
+      "type": "package",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/8.0.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "LICENSE.TXT",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net461/Microsoft.Extensions.DependencyInjection.Abstractions.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/net6.0/_._",
+        "buildTransitive/netcoreapp2.0/Microsoft.Extensions.DependencyInjection.Abstractions.targets",
+        "lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/net6.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/net6.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/net7.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/net7.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+        "microsoft.extensions.dependencyinjection.abstractions.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "RagFlow.Net.Core/0.1.0": {
+      "type": "project",
+      "path": "../../src/RagFlow.Net.Core/RagFlow.Net.Core.csproj",
+      "msbuildProject": "../../src/RagFlow.Net.Core/RagFlow.Net.Core.csproj"
+    },
+    "RagFlow.Net.Extensions/0.1.0": {
+      "type": "project",
+      "path": "../../src/RagFlow.Net.Extensions/RagFlow.Net.Extensions.csproj",
+      "msbuildProject": "../../src/RagFlow.Net.Extensions/RagFlow.Net.Extensions.csproj"
+    },
+    "RagFlow.Net.Providers.OpenAI/0.1.0": {
+      "type": "project",
+      "path": "../../src/RagFlow.Net.Providers.OpenAI/RagFlow.Net.Providers.OpenAI.csproj",
+      "msbuildProject": "../../src/RagFlow.Net.Providers.OpenAI/RagFlow.Net.Providers.OpenAI.csproj"
+    },
+    "RagFlow.Net.VectorStores.InMemory/0.1.0": {
+      "type": "project",
+      "path": "../../src/RagFlow.Net.VectorStores.InMemory/RagFlow.Net.VectorStores.InMemory.csproj",
+      "msbuildProject": "../../src/RagFlow.Net.VectorStores.InMemory/RagFlow.Net.VectorStores.InMemory.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "RagFlow.Net.Core >= 0.1.0",
+      "RagFlow.Net.Extensions >= 0.1.0",
+      "RagFlow.Net.Providers.OpenAI >= 0.1.0",
+      "RagFlow.Net.VectorStores.InMemory >= 0.1.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\HP\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "0.1.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\HP\\projects\\RagFlow.Net\\samples\\RagFlow.Net.Samples.Console\\RagFlow.Net.Samples.Console.csproj",
+      "projectName": "RagFlow.Net.Samples.Console",
+      "projectPath": "C:\\Users\\HP\\projects\\RagFlow.Net\\samples\\RagFlow.Net.Samples.Console\\RagFlow.Net.Samples.Console.csproj",
+      "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\HP\\projects\\RagFlow.Net\\samples\\RagFlow.Net.Samples.Console\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\HP\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "C:\\Users\\HP\\projects\\RagFlow.Net\\src\\RagFlow.Net.Core\\RagFlow.Net.Core.csproj": {
+              "projectPath": "C:\\Users\\HP\\projects\\RagFlow.Net\\src\\RagFlow.Net.Core\\RagFlow.Net.Core.csproj"
+            },
+            "C:\\Users\\HP\\projects\\RagFlow.Net\\src\\RagFlow.Net.Extensions\\RagFlow.Net.Extensions.csproj": {
+              "projectPath": "C:\\Users\\HP\\projects\\RagFlow.Net\\src\\RagFlow.Net.Extensions\\RagFlow.Net.Extensions.csproj"
+            },
+            "C:\\Users\\HP\\projects\\RagFlow.Net\\src\\RagFlow.Net.Providers.OpenAI\\RagFlow.Net.Providers.OpenAI.csproj": {
+              "projectPath": "C:\\Users\\HP\\projects\\RagFlow.Net\\src\\RagFlow.Net.Providers.OpenAI\\RagFlow.Net.Providers.OpenAI.csproj"
+            },
+            "C:\\Users\\HP\\projects\\RagFlow.Net\\src\\RagFlow.Net.VectorStores.InMemory\\RagFlow.Net.VectorStores.InMemory.csproj": {
+              "projectPath": "C:\\Users\\HP\\projects\\RagFlow.Net\\src\\RagFlow.Net.VectorStores.InMemory\\RagFlow.Net.VectorStores.InMemory.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.200"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

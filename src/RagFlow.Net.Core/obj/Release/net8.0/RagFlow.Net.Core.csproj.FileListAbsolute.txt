@@ -1,0 +1,13 @@
+C:\Users\HP\projects\RagFlow.Net\src\RagFlow.Net.Core\obj\Release\net8.0\RagFlow.Net.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\projects\RagFlow.Net\src\RagFlow.Net.Core\obj\Release\net8.0\RagFlow.Net.Core.AssemblyInfoInputs.cache
+C:\Users\HP\projects\RagFlow.Net\src\RagFlow.Net.Core\obj\Release\net8.0\RagFlow.Net.Core.AssemblyInfo.cs
+C:\Users\HP\projects\RagFlow.Net\src\RagFlow.Net.Core\obj\Release\net8.0\RagFlow.Net.Core.csproj.CoreCompileInputs.cache
+C:\Users\HP\projects\RagFlow.Net\src\RagFlow.Net.Core\bin\Release\net8.0\RagFlow.Net.Core.deps.json
+C:\Users\HP\projects\RagFlow.Net\src\RagFlow.Net.Core\bin\Release\net8.0\RagFlow.Net.Core.dll
+C:\Users\HP\projects\RagFlow.Net\src\RagFlow.Net.Core\bin\Release\net8.0\RagFlow.Net.Core.pdb
+C:\Users\HP\projects\RagFlow.Net\src\RagFlow.Net.Core\bin\Release\net8.0\RagFlow.Net.Core.xml
+C:\Users\HP\projects\RagFlow.Net\src\RagFlow.Net.Core\obj\Release\net8.0\RagFlow.Net.Core.dll
+C:\Users\HP\projects\RagFlow.Net\src\RagFlow.Net.Core\obj\Release\net8.0\refint\RagFlow.Net.Core.dll
+C:\Users\HP\projects\RagFlow.Net\src\RagFlow.Net.Core\obj\Release\net8.0\RagFlow.Net.Core.xml
+C:\Users\HP\projects\RagFlow.Net\src\RagFlow.Net.Core\obj\Release\net8.0\RagFlow.Net.Core.pdb
+C:\Users\HP\projects\RagFlow.Net\src\RagFlow.Net.Core\obj\Release\net8.0\ref\RagFlow.Net.Core.dll

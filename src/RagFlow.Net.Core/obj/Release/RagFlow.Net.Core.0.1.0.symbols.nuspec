@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>RagFlow.Net.Core</id>
+    <version>0.1.0</version>
+    <title>RagFlow.Net Core</title>
+    <authors>RagFlow Contributors</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <readme>README.md</readme>
+    <projectUrl>https://github.com/your-org/ragflow-net</projectUrl>
+    <description>Core abstractions and pipeline primitives for RagFlow.Net.</description>
+    <tags>rag ai llm embeddings retrieval vector-db</tags>
+    <repository type="git" url="https://github.com/your-org/ragflow-net" />
+    <dependencies>
+      <group targetFramework="net8.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\HP\projects\RagFlow.Net\src\RagFlow.Net.Core\bin\Release\net8.0\RagFlow.Net.Core.pdb" target="lib\net8.0\RagFlow.Net.Core.pdb" />
+  </files>
+</package>
